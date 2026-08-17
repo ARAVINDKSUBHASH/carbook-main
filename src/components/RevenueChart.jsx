@@ -19,13 +19,13 @@ export default function RevenueChart({ data }) {
   } Z`
 
   return (
-    <div className="rounded-xl border border-slate-200 bg-white p-5 shadow-card">
+    <div className="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-card">
       <div className="mb-4 flex items-start justify-between">
         <div>
-          <h3 className="text-base font-bold text-slate-800">Weekly Revenue & Booking Trend</h3>
-          <p className="text-xs text-slate-400">Revenue metrics based on peak rental hours</p>
+          <h3 className="text-base font-bold text-slate-800 dark:text-slate-100">Weekly Revenue & Booking Trend</h3>
+          <p className="text-xs text-slate-400 dark:text-slate-500">Revenue metrics based on peak rental hours</p>
         </div>
-        <div className="flex items-center gap-1.5 text-xs text-slate-500">
+        <div className="flex items-center gap-1.5 text-xs text-slate-500 dark:text-slate-400">
           <span className="h-2 w-2 rounded-full bg-wine-600" />
           Daily Revenue ($)
         </div>
@@ -46,20 +46,33 @@ export default function RevenueChart({ data }) {
             x2={width - padX}
             y1={padY + (i * (height - padY * 2)) / 3}
             y2={padY + (i * (height - padY * 2)) / 3}
-            stroke="#eef1f5"
+            className="stroke-slate-100 dark:stroke-slate-800"
           />
         ))}
 
         <path d={areaPath} fill="url(#areaFill)" />
-        <path d={linePath} fill="none" stroke="#7a1640" strokeWidth="2.5" />
+        <path d={linePath} fill="none" className="stroke-wine-600 dark:stroke-wine-400" strokeWidth="2.5" />
 
         {points.map((p, i) => (
           <g key={i}>
-            <circle cx={p.x} cy={p.y} r="4" fill="#fff" stroke="#7a1640" strokeWidth="2.5" />
-            <text x={p.x} y={p.y - 12} textAnchor="middle" fontSize="11" fontWeight="600" fill="#334155">
+            <circle
+              cx={p.x}
+              cy={p.y}
+              r="4"
+              className="fill-white dark:fill-slate-900 stroke-wine-600 dark:stroke-wine-400"
+              strokeWidth="2.5"
+            />
+            <text
+              x={p.x}
+              y={p.y - 12}
+              textAnchor="middle"
+              fontSize="11"
+              fontWeight="600"
+              className="fill-slate-700 dark:fill-slate-200"
+            >
               ${p.revenue.toLocaleString()}
             </text>
-            <text x={p.x} y={height + 14} textAnchor="middle" fontSize="11" fill="#94a3b8">
+            <text x={p.x} y={height + 14} textAnchor="middle" fontSize="11" className="fill-slate-400 dark:fill-slate-500">
               {p.day}
             </text>
           </g>

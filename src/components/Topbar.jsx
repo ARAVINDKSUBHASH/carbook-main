@@ -1,6 +1,9 @@
-import { Search, Sun, ChevronDown, Car } from 'lucide-react'
+import { Search, Sun, Moon, ChevronDown, Car } from 'lucide-react'
+import { useTheme } from '../context/ThemeContext.jsx'
 
 export default function Topbar() {
+  const { theme, toggleTheme } = useTheme()
+
   return (
     <header className="flex h-14 items-center justify-between bg-wine-600 px-4 text-white">
       <div className="flex items-center gap-3">
@@ -9,10 +12,15 @@ export default function Topbar() {
         </div>
       </div>
 
-      
-
       <div className="flex items-center gap-3">
-        
+        <button
+          onClick={toggleTheme}
+          className="rounded-full p-2 text-white/80 hover:bg-white/10"
+          aria-label="Toggle theme"
+        >
+          {theme === 'dark' ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
+        </button>
+
         <div className="flex items-center gap-2">
           <div className="relative">
             <div className="flex h-8 w-8 items-center justify-center rounded-full bg-white text-sm font-semibold text-wine-600">

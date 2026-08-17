@@ -4,8 +4,6 @@
 @tailwind components;
 @tailwind utilities;
 
-
-
 html,
 body,
 #root {
@@ -13,7 +11,7 @@ body,
 }
 
 body {
-  @apply bg-slate-50 text-slate-800 antialiased;
+  @apply bg-slate-50 text-slate-800 antialiased dark:bg-slate-950 dark:text-slate-100;
 }
 
 ::-webkit-scrollbar {

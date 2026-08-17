@@ -141,10 +141,10 @@ export const bookings = [
 ]
 
 export const statusStyles = {
-  Ongoing: 'bg-emerald-50 text-emerald-700',
-  Confirmed: 'bg-amber-50 text-amber-700',
-  Cancelled: 'bg-rose-50 text-rose-700',
-  'No Show': 'bg-slate-100 text-slate-600',
+  Ongoing: 'bg-emerald-50 dark:bg-emerald-500/10 text-emerald-700 dark:text-emerald-400',
+  Confirmed: 'bg-amber-50 dark:bg-amber-500/10 text-amber-700 dark:text-amber-400',
+  Cancelled: 'bg-rose-50 dark:bg-rose-500/10 text-rose-700 dark:text-rose-400',
+  'No Show': 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400',
 }
 
 // Customer Management
@@ -222,14 +222,14 @@ export const customers = [
 ]
 
 export const tierStyles = {
-  Platinum: 'bg-violet-50 text-violet-700',
-  Gold: 'bg-amber-50 text-amber-700',
-  Silver: 'bg-slate-100 text-slate-600',
+  Platinum: 'bg-violet-50 dark:bg-violet-500/10 text-violet-700 dark:text-violet-400',
+  Gold: 'bg-amber-50 dark:bg-amber-500/10 text-amber-700 dark:text-amber-400',
+  Silver: 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400',
 }
 
 export const customerStatusStyles = {
-  Active: 'bg-emerald-50 text-emerald-700',
-  Suspended: 'bg-rose-50 text-rose-700',
+  Active: 'bg-emerald-50 dark:bg-emerald-500/10 text-emerald-700 dark:text-emerald-400',
+  Suspended: 'bg-rose-50 dark:bg-rose-500/10 text-rose-700 dark:text-rose-400',
 }
 
 // Fleet > Vehicle Type
@@ -257,10 +257,10 @@ export const vehiclesFull = [
 ]
 
 export const vehicleStatusStyles = {
-  'On Trip': 'bg-rose-50 text-rose-700',
-  Reserved: 'bg-amber-50 text-amber-700',
-  Available: 'bg-emerald-50 text-emerald-700',
-  Servicing: 'bg-slate-100 text-slate-600',
+  'On Trip': 'bg-rose-50 dark:bg-rose-500/10 text-rose-700 dark:text-rose-400',
+  Reserved: 'bg-amber-50 dark:bg-amber-500/10 text-amber-700 dark:text-amber-400',
+  Available: 'bg-emerald-50 dark:bg-emerald-500/10 text-emerald-700 dark:text-emerald-400',
+  Servicing: 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400',
 }
 
 // Branches > Branch Details
